@@ -1,2 +1,0 @@
-### The series I want to get notified for has more than one group collaborating (e.g. Viz, MangaPlus) what should I do?
-Choose one of the groups in the dropdown list and you will get notified even if they're collaborating with another group.
